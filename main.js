@@ -300,7 +300,10 @@
       if (mouse.active) for (i = 0; i < nodes.length; i++) {
         p = nodes[i]; dx = p.x - mouse.x; dy = p.y - mouse.y; d = Math.sqrt(dx * dx + dy * dy);
         if (!p.held && d < REACH && held < MAX_HELD) { p.held = true; held++; }
-        if (p.held && d > RING) { p.x -= dx * k; p.y -= dy * k; }
+        if (p.held && d > RING) {
+          var pull = Math.min(k, 1 - RING / d);  // 最多拉到圆圈上，不冲进圈内
+          p.x -= dx * pull; p.y -= dy * pull;
+        }
       }
     }
 

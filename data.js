@@ -7,85 +7,138 @@
  * ===================================================================== */
 window.SITE = {
   /* ---------- Identity (sidebar) ---------- */
-  name: "Your Name",
-  nameAlt: "",                       // 可选：中文名，例如 "你的名字"；留空不显示
-  headline: "M.S. Student in Information &amp; Communication Engineering<br>Satellite Communications · GNSS / LEO Positioning",
+  name: "Tianzhao Shi",
+  nameAlt: "时天昭",
+  headline: "Ph.D. Student · Dept. of Navigation Systems, AIRCAS, UCAS<br>Trustworthy Multi-Sensor Fusion · GNSS / LiDAR / LEO PNT",
   avatar: "",                        // e.g. "assets/avatar.jpg"; empty → initials
-  location: "City, Country",
-  affiliation: "Your University",
+  location: "Beijing, China",
+  affiliation: "AIRCAS, UCAS",
   links: [
     // icon: mail / github / scholar / linkedin / cv / blog / bilibili / x / link
-    { icon: "mail",     label: "Email",          href: "mailto:you@example.com" },
-    { icon: "cv",       label: "CV (PDF)",       href: "assets/cv.pdf" },
-    { icon: "github",   label: "GitHub",         href: "https://github.com/yourname" },
-    { icon: "scholar",  label: "Google Scholar", href: "#" },
-    { icon: "linkedin", label: "LinkedIn",       href: "#" },
+    { icon: "mail",     label: "Email",          href: "mailto:shitianzhao24@mails.ucas.ac.cn" },
+    { icon: "github",   label: "GitHub",         href: "https://github.com/NorthZhao" },
+    // { icon: "cv",       label: "CV (PDF)",       href: "assets/cv.pdf" },
+    // { icon: "scholar",  label: "Google Scholar", href: "#" },
+    // { icon: "linkedin", label: "LinkedIn",       href: "#" },
   ],
 
   /* ---------- About ---------- */
   about: [
-    "Hi! I'm <b>Your Name</b>, a second-year M.S. student in Information and Communication Engineering at <a href=\"#\">Your University</a>, advised by <a href=\"#\">Prof. Advisor</a>. I received my B.Eng. in Communication Engineering from <a href=\"#\">Another University</a>.",
-    "My research focuses on <b>LEO satellite communications</b> and <b>GNSS / LEO-based positioning, navigation and timing (PNT)</b> — including signal acquisition and tracking, Doppler estimation, and constellation-level system modeling.",
-    "I am currently looking for <b>full-time positions in satellite communications, GNSS or wireless signal processing</b> starting in 2027. Feel free to reach out by email.",
+    "Hi! I'm <b>Tianzhao Shi (时天昭)</b>, a Ph.D. student in Signal &amp; Communication Engineering at the Department of Navigation Systems, <a href=\"http://www.aircas.cas.cn/\" target=\"_blank\" rel=\"noopener\">Aerospace Information Research Institute (AIRCAS)</a>, <a href=\"https://www.ucas.ac.cn/\" target=\"_blank\" rel=\"noopener\">University of Chinese Academy of Sciences (UCAS)</a>. Prior to that, I received my B.Eng. in Communication Engineering from Chongxin College, <a href=\"https://www.sdu.edu.cn/\" target=\"_blank\" rel=\"noopener\">Shandong University</a> in 2024.",
+    "My research focuses on <b>trustworthy multi-sensor fusion positioning for autonomous driving</b>, with emphasis on GNSS robustness in occluded and degraded environments — including <b>LiDAR-aided GNSS cycle-slip detection and repair</b>, <b>TDCP / LIO-SAM factor-graph fusion</b>, and <b>LEO-aided GNSS/INS tightly coupled navigation</b>.",
+    "I have a strong foundation in GNSS positioning (RTK, PPP, TDCP), inertial navigation, and engineering deployment in C++ / MATLAB / Python on Linux. Feel free to reach out by email for academic discussions or collaborations.",
   ],
 
   /* ---------- News (newest first) ---------- */
   news: [
-    { date: "2026.12", text: "One paper on LEO opportunistic positioning submitted to <b>Some Journal</b>." },
-    { date: "2026.09", text: "Joined <b>Some Satellite Company</b> as a Communication Algorithm Intern." },
-    { date: "2026.06", text: "Received the <b>Some Scholarship</b>." },
-    { date: "2026.03", text: "One paper accepted to <b>ION GNSS+ 2026</b> (placeholder)." },
-    { date: "2025.09", text: "Started my M.S. at <b>Your University</b>." },
+    { date: "2026.03", text: "Started research on <b>LiDAR-aided GNSS cycle-slip detection &amp; repair</b> and TDCP / LIO-SAM factor-graph fusion (manuscript in preparation)." },
+    { date: "2025.11", text: "Won <b>1st Place (Champion)</b> at the Rock Climbing Challenge." },
+    { date: "2024.09", text: "Started my Ph.D. at <b>AIRCAS, UCAS</b>; won <b>Second Prize (Beijing Division)</b> in the China International College Students' Innovation Competition." },
+    { date: "2024.06", text: "Graduated with a B.Eng. in Communication Engineering from <b>Shandong University</b> (Chongxin College)." },
   ],
 
   /* ---------- Education ---------- */
   education: [
-    { logo: "", org: "Your University",    url: "#", date: "2025.09 – Present", role: "M.S. in Information &amp; Communication Engineering", note: "GPA 3.8 / 4.0" },
-    { logo: "", org: "Another University", url: "#", date: "2021.09 – 2025.06", role: "B.Eng. in Communication Engineering", note: "Ranked top 5%" },
+    {
+      logo: "",
+      org: "University of Chinese Academy of Sciences (UCAS)",
+      url: "https://www.ucas.ac.cn/",
+      date: "2024.09 – Present",
+      role: "Ph.D. Student · Dept. of Navigation Systems, AIRCAS",
+      note: "Signal &amp; Communication Engineering · GPA 3.63 / 5.0",
+    },
+    {
+      logo: "",
+      org: "Shandong University",
+      url: "https://www.sdu.edu.cn/",
+      date: "2020.09 – 2024.06",
+      role: "B.Eng. in Communication Engineering (Chongxin College)",
+      note: "GPA 4.092 / 5.000 · Rank 6 / 23",
+    },
   ],
 
   /* ---------- Experience ---------- */
   experience: [
-    { logo: "", org: "Some Satellite Company", url: "#", date: "2026.09 – Present", role: "Communication Algorithm Intern",
-      points: ["Designed a Doppler pre-compensation scheme for LEO downlinks, reducing residual frequency offset by <b>XX%</b>.", "Built a link-budget and coverage simulation toolkit for a XX-satellite constellation."] },
-    { logo: "", org: "Some Research Lab", url: "#", date: "2026.03 – 2026.08", role: "Research Intern · GNSS",
-      points: ["Implemented a multi-GNSS RTK pipeline; achieved <b>cm-level</b> accuracy in open-sky tests."] },
-  ],
-
-  /* ---------- Projects (the most important section for job hunting) ---------- */
-  projects: [
     {
-      title: "Positioning with LEO Signals of Opportunity",
-      badge: "Research",
-      image: "",            // e.g. "assets/leo.png"; empty → generated thumbnail
-      thumbStyle: "orbit",   // generated thumbnail: skyplot / orbit / spectrum / scatter / attn / chart / grid / wave
-      links: [{ label: "Paper", href: "#" }, { label: "Code", href: "#" }],
-      tags: ["LEO", "Doppler Positioning", "MATLAB"],
+      logo: "",
+      org: "Qingsoft Innovation Technology Group",
+      url: "#",
+      date: "2024.12 – 2025.01",
+      role: "R&amp;D Intern · Computer Vision",
       points: [
-        "Estimated user position from Doppler measurements of non-cooperative LEO broadband satellites.",
-        "Achieved XX m horizontal accuracy with XX satellites over a XX-minute window.",
+        "Assisted in developing computer-vision-based robotic arm control and autonomous driving mini-car systems.",
+        "Debugged Python control pipelines for robotic arm tasks and verified lane-keeping / vehicle pose estimation models.",
       ],
     },
     {
-      title: "Software-Defined GNSS Receiver: Acquisition &amp; Tracking",
-      badge: "SDR",
-      image: "", thumbStyle: "spectrum",
-      links: [{ label: "Code", href: "#" }],
-      tags: ["GPS L1 C/A", "Python", "USRP"],
-      points: ["Implemented parallel code-phase acquisition and DLL/PLL tracking loops on recorded IF data.", "Acquired XX satellites with C/N₀ down to XX dB-Hz."],
+      logo: "",
+      org: "Qingdao Ouhaixing Aerospace Technology Research Institute",
+      url: "#",
+      date: "2023.09 – 2023.11",
+      role: "Communication Engineer Intern · R&amp;D Dept.",
+      points: [
+        "Reproduced satellite signal processing algorithms from research papers in MATLAB, including blind Doppler frequency estimation for satellite signals.",
+      ],
+    },
+  ],
+
+  /* ---------- Projects ---------- */
+  projects: [
+    {
+      title: "LiDAR-Aided GNSS Cycle-Slip Detection &amp; TDCP/LIO-SAM Fusion",
+      badge: "Research · 2026",
+      image: "",
+      thumbStyle: "scatter",
+      links: [],
+      tags: ["GNSS / TDCP", "LIO-SAM", "Factor Graph", "C++", "MATLAB"],
+      points: [
+        "Constructed Time-Differenced Carrier Phase (TDCP) observations from SPP results and broadcast ephemerides to estimate epoch-wise position increments via least squares.",
+        "Proposed a single-frequency cycle-slip detection and repair algorithm using satellite observation residuals.",
+        "Integrated TDCP increments into LIO-SAM front-end/back-end factor-graph optimization, achieving <b>cm-level</b> accuracy comparable to RTK-aided LIO-SAM without base stations or PPP external products.",
+      ],
     },
     {
-      title: "Multi-GNSS RTK Positioning in Urban Canyons",
-      badge: "Course Project",
-      image: "", thumbStyle: "scatter",
-      links: [{ label: "Report", href: "#" }],
-      tags: ["RTKLIB", "C++", "Kalman Filter"],
-      points: ["Fused GPS / BDS / Galileo observations; analyzed fix rate and CEP under multipath."],
+      title: "LEO-Aided GNSS/INS Tightly Coupled Integrated Navigation",
+      badge: "B.Eng. Thesis · 2024",
+      image: "",
+      thumbStyle: "orbit",
+      links: [],
+      tags: ["LEO / GNSS", "INS", "IEKF", "PSINS", "STK"],
+      points: [
+        "Built a LEO-aided GNSS/INS tightly coupled navigation system on the open-source PSINS framework.",
+        "Simulated vehicle trajectories, IMU measurements, and STK-based LEO satellite orbits, pseudoranges, and Doppler observations.",
+        "Jointly processed GNSS and LEO measurements and fused them with INS via an Iterated Extended Kalman Filter (IEKF).",
+      ],
+    },
+    {
+      title: "One Student One Chip (YSYX): RISC-V Processor Design",
+      badge: "Hardware · 2023",
+      image: "",
+      thumbStyle: "grid",
+      links: [],
+      tags: ["RISC-V (RV64IM)", "Verilog", "C", "Linux"],
+      points: [
+        "Independently implemented an RV64IM processor core (NPC) in Verilog on Linux, along with a C-based ISA simulator, debugger, trace, and DiffTest verification flow.",
+        "Built the full stack from hardware and ISA to Abstract Machine (AM: TRM, IOE for UART/timer/keyboard/VGA, klib) supporting bare-metal applications.",
+      ],
+    },
+    {
+      title: "Real-Time License Plate Recognition with YOLOv5 + LPRNet",
+      badge: "Industry · 2022",
+      image: "",
+      thumbStyle: "chart",
+      links: [],
+      tags: ["YOLOv5", "LPRNet", "ONNX", "SOPHGO SE5"],
+      points: [
+        "Built a license plate detection and recognition pipeline in collaboration with SOPHGO, achieving <b>96.5%</b> accuracy at <b>2 ms/image</b>.",
+        "Fine-tuned LPRNet on augmented CCPD data, added perspective rectification between YOLOv5 and LPRNet, and deployed the ONNX model onto an SE5 edge micro-server.",
+      ],
     },
     {
       title: "LLM Lens: An Interactive Lab for Attention and Temperature Sampling",
       badge: "Side Project",
-      image: "", thumbStyle: "attn",
+      image: "",
+      thumbStyle: "attn",
       links: [
         { label: "Demo", href: "https://northzhao.github.io/LLM/" },
         { label: "Code", href: "https://github.com/NorthZhao/LLM" },
@@ -98,28 +151,34 @@ window.SITE = {
   /* ---------- Publications (set to [] if none) ---------- */
   pubNote: "† denotes equal contribution",
   publications: [
-    {
-      title: "Paper Title Goes Here: e.g. Doppler-Based Positioning Using LEO Mega-Constellations",
-      venue: "ION GNSS+ 2026 (placeholder)", venueUrl: "#",
-      authors: "<b>Your Name</b>†, Coauthor A†, Coauthor B, Advisor C",
-      badge: "Conf 2026", image: "", thumbStyle: "skyplot",
-      links: [{ label: "PDF", href: "#" }, { label: "Code", href: "#" }],
-      points: ["One sentence summarizing the contribution."],
-    },
+    // 论文投稿/录用后取消注释并填写：
+    // {
+    //   title: "LiDAR-Aided Single-Frequency GNSS Cycle-Slip Detection and TDCP/LIO-SAM Fusion",
+    //   venue: "Under Review", venueUrl: "#",
+    //   authors: "<b>Tianzhao Shi</b>, ...",
+    //   badge: "2026", image: "", thumbStyle: "skyplot",
+    //   links: [{ label: "PDF", href: "#" }],
+    //   points: ["One sentence summarizing the contribution."],
+    // },
   ],
 
   /* ---------- Skills ---------- */
   skills: [
-    { group: "Domains",   items: ["LEO SatCom", "GNSS / PNT", "Doppler Positioning", "Link Budget", "OFDM"] },
-    { group: "Languages", items: ["MATLAB", "Python", "C++"] },
-    { group: "Tools",     items: ["STK", "RTKLIB", "GNU Radio", "USRP", "Git / Linux"] },
+    { group: "Research",  items: ["GNSS (RTK / PPP / TDCP)", "Multi-Sensor Fusion", "LIO-SAM", "LEO / INS Navigation", "Signal Processing"] },
+    { group: "Languages", items: ["C++", "MATLAB", "Python", "Verilog", "LaTeX"] },
+    { group: "Tools",     items: ["Linux", "STK", "PSINS", "ONNX", "Git"] },
   ],
 
   /* ---------- Honors ---------- */
   honors: [
-    { date: "2026", text: "Some Scholarship (top 2%)" },
-    { date: "2024", text: "First Prize, National XX Electronic Design Contest" },
-    { date: "2023", text: "Outstanding Student Award" },
+    { date: "2025.11", text: "<b>Champion</b>, Rock Climbing Challenge" },
+    { date: "2024.09", text: "<b>Second Prize (Beijing Division)</b>, China International College Students' Innovation Competition" },
+    { date: "2023.04", text: "<b>1st Place (Preliminary)</b>, Huawei Software Elite Challenge" },
+    { date: "2022.10", text: "<b>First-Class Special Talent Scholarship</b>, Shandong University" },
+    { date: "2022.09", text: "<b>Third Prize (Provincial)</b>, National Undergraduate Electronics Design Contest" },
+    { date: "2022.05", text: "<b>First Prize (Provincial)</b>, 12th National College Mathematics Competition" },
+    { date: "2021.12", text: "<b>National First Prize (Rank 51 in Province)</b>, 12th National College Mathematics Competition" },
+    { date: "2021.10", text: "<b>First-Class Academic Scholarship</b>, Shandong University" },
   ],
 
   /* ---------- Footer ---------- */
